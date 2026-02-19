@@ -106,5 +106,95 @@
     "stock": 4,
     "warranty_months": 24,
     "tags": ["ups", "สำรองไฟ", "ไฟดับ"]
+  },
+  {
+    "sku": "MS-STEEL-AEROX",
+    "name": "SteelSeries Aerox 3 Wireless",
+    "category": "Mouse",
+    "price": 2590,
+    "stock": 4,
+    "warranty_months": 24,
+    "tags": ["mouse", "เมาส์", "wireless", "gaming", "steelseries"]
+  },
+  {
+    "sku": "KB-KEYCHRON-K2",
+    "name": "Keychron K2 Wireless Mechanical Keyboard",
+    "category": "Keyboard",
+    "price": 3290,
+    "stock": 6,
+    "warranty_months": 12,
+    "tags": ["keyboard", "mechanical", "wireless", "คีย์บอร์ด"]
+  },
+  {
+    "sku": "HD-SSD-4TB",
+    "name": "SSD NVMe 4TB Gen4",
+    "category": "Storage",
+    "price": 7990,
+    "stock": 2,
+    "warranty_months": 60,
+    "tags": ["ssd", "nvme", "4tb", "gen4"]
+  },
+  {
+    "sku": "HD-HDD-4TB",
+    "name": "HDD 4TB 3.5\"",
+    "category": "Storage",
+    "price": 2890,
+    "stock": 8,
+    "warranty_months": 24,
+    "tags": ["hdd", "4tb", "จานหมุน"]
+  },
+  {
+    "sku": "RAM-DDR5-32",
+    "name": "RAM DDR5 32GB 5600",
+    "category": "RAM",
+    "price": 3890,
+    "stock": 3,
+    "warranty_months": 36,
+    "tags": ["ram", "ddr5", "32gb", "แรม"]
+  },
+  {
+    "sku": "MON-34UW",
+    "name": "Monitor 34\" UltraWide 144Hz",
+    "category": "Monitor",
+    "price": 12900,
+    "stock": 1,
+    "warranty_months": 36,
+    "tags": ["monitor", "ultrawide", "34นิ้ว", "144hz"]
+  },
+  {
+    "sku": "RTR-AX5400",
+    "name": "Wi-Fi Router AX5400",
+    "category": "Network",
+    "price": 3990,
+    "stock": 5,
+    "warranty_months": 36,
+    "tags": ["router", "wifi6", "ax5400"]
+  },
+  {
+    "sku": "UPS-1500VA",
+    "name": "UPS 1500VA Pure Sine Wave",
+    "category": "Power",
+    "price": 4590,
+    "stock": 2,
+    "warranty_months": 24,
+    "tags": ["ups", "สำรองไฟ", "pure sine"]
+  },
+  {
+    "sku": "CPU-I5-13400",
+    "name": "Intel Core i5-13400",
+    "category": "CPU",
+    "price": 7290,
+    "stock": 7,
+    "warranty_months": 36,
+    "tags": ["cpu", "intel", "i5", "13th gen"]
+  },
+  {
+    "sku": "GPU-RX7600",
+    "name": "Radeon RX 7600 8GB",
+    "category": "GPU",
+    "price": 9990,
+    "stock": 3,
+    "warranty_months": 36,
+    "tags": ["gpu", "radeon", "7600", "การ์ดจอ"]
   }
 ]
