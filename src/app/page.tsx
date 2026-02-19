@@ -74,14 +74,19 @@ export default function Home() {
 
   // ✨ Typing Effect
   function typeEffect(text: string) {
-    setTypedAnswer("");
-    let i = 0;
-    const interval = setInterval(() => {
-      setTypedAnswer((prev) => prev + text[i]);
+  setTypedAnswer("");
+  let i = 0;
+
+  const interval = setInterval(() => {
+    if (i < text.length) {
+      setTypedAnswer((prev) => prev + text.charAt(i));
       i++;
-      if (i >= text.length) clearInterval(interval);
-    }, 25);
-  }
+    } else {
+      clearInterval(interval);
+    }
+  }, 25);
+}
+
 
   function start() {
     setResult({});
